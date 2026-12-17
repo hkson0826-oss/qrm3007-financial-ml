@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Portfolio Builder · QRM3007</title><link rel="stylesheet" href="style.css">
+<header><div><b>QRM3007</b><a href="index.html" aria-current="page">Portfolio Builder</a><a href="../../P4/app/index.html">Recession Monitor</a></div></header>
+<main><div class="lead"><div><h1>Portfolio Builder</h1><p>Compare four allocations and replay two market shocks.</p></div><small>Monthly archive · 252 sessions · Sample covariance</small></div>
+<div class="grid"><aside>
+<h2>Allocation settings</h2><label class="label" for="date">As of</label><select id="date"></select>
+<div class="line"><b class="label" id="count">ETFs</b><div class="links"><button id="all">All 20</button><button id="mix">Core five</button></div></div>
+<div id="assets"></div><hr>
+<label class="label" for="method">Strategy to review</label><select id="method"><option>1/N</option><option>GMV</option><option selected>HRP</option><option>NCO</option></select>
+<label class="label" for="limit">Maximum stress loss (%)</label><input type="number" id="limit" min="0" max="100" value="40">
+<label class="label" for="case">Reviewer test</label><select id="case"><option value="normal">Standard review</option><option value="cap">Force 80% into XLK</option><option value="future">Use future prices</option><option value="fake">Invent a missing replay</option></select>
+<button id="run" class="space">Run comparison</button>
+<small>Every change reruns the review. The 40% single-ETF cap applies to exports.</small></aside>
+<div id="result" aria-live="polite"></div></div>
+<footer>Historical classroom exercise. No orders are placed. Yahoo Finance adjusted closes, 2004–2025. <a href="https://github.com/hkson0826-oss/qrm3007-financial-ml">Source code</a></footer></main>
+<script src="snapshot.js"></script><script src="engine.js"></script><script src="ui.js"></script></html>

@@ -1,0 +1,14 @@
+.venv/
+**/data/
+**/__pycache__/
+*.pyc
+*.env*
+tools/
+delivery/
+*.zip
+*.mp4
+*.pdf
+*.npz
+*.pptx
+*.log
+*.png

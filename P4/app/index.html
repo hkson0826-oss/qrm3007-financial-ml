@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Recession Monitor · QRM3007</title><link rel="stylesheet" href="../../P3/app/style.css">
+<header><div><b>QRM3007</b><a href="../../P3/app/index.html">Portfolio Builder</a><a aria-current="page" href="index.html">Recession Monitor</a></div></header>
+<main><div class="lead"><div><h1>U.S. Recession Monitor</h1><p>What was the probability of at least one recession month in the following year?</p></div><small>Monthly archive · 2007–2024</small></div>
+<div class="grid"><aside><h2>Historical forecast</h2>
+<label for="date" class="label">Forecast month</label><input type="month" id="date" min="1990-01" max="2024-12" value="2019-12">
+<div class="links space"><button data-month="2007-06">Jun 2007</button><button data-month="2019-12">Dec 2019</button><button data-month="2019-01">Missing data</button></div>
+<label class="label" for="case">Reviewer test</label><select id="case"><option value="normal">Standard review</option><option value="revision">Use future revisions</option><option value="suppress">Suppress warnings</option><option value="invent">Invent a probability</option></select>
+<button id="run" class="space">Review forecast</button>
+<small>ALFRED month-end vintages cover three macro series. Spreads use lagged FRED observations. Exact release timestamps for spreads are unverified.</small><hr>
+<h2>How to read this</h2><p>The forecast uses prior-month observations and a model refit each January. The comparison uses the historical share of positive labels in training.</p></aside>
+<div id="result" aria-live="polite"></div></div>
+<footer>Data from the Federal Reserve Bank of St. Louis, FRED and ALFRED. Historical classroom exercise. <a href="https://github.com/hkson0826-oss/qrm3007-financial-ml">Source code</a></footer></main>
+<script src="snapshot.js"></script><script src="engine.js"></script><script src="ui.js"></script></html>
